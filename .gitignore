@@ -1,0 +1,25 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# downloaded data and generated outputs (re-created by the scripts)
+data/
+results/
+figures/
+
+# report
+*.tex
+*.bib
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# course material
+lecture/
